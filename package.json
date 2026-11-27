@@ -1,0 +1,14 @@
+{
+  "name": "vault-redemption",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "本地合成业务资料",
+  "engines": {
+    "node": ">=22.22.1 <23"
+  },
+  "scripts": {
+    "inspect": "node tools/inspect-data.mjs",
+    "test": "node --test"
+  }
+}
